@@ -1,0 +1,16 @@
+{
+  "name": "Gym Management System",
+  "short_name": "GymMS",
+  "description": "Production gym management for members, attendance, payments and reports.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d3d25",
+  "theme_color": "#15743e",
+  "icons": [
+    { "src": "/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/icons/maskable.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ],
+  "categories": ["business", "productivity", "health"]
+}
